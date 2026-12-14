@@ -346,10 +346,9 @@ document.addEventListener('click', function (e) {
 
     dropdowns.forEach(card => {
         const button = card.querySelector('button');
-        const menu = card.querySelector('.catalogue-dropdown-menu');
 
-        if (menu && button && !card.contains(e.target)) {
-            menu.classList.remove('show');
+        if (button && !card.contains(e.target)) {
+            card.querySelectorAll('.catalogue-dropdown-menu').forEach(m => m.classList.remove('show'));
             card.classList.remove('active');
         }
     });

@@ -19,6 +19,7 @@ module.exports = {
   "Miranda Price list.pdf":                       "Miranda / Dormer",
   "Mittal Files & Tools Price List.pdf":          "Mittal Files & Tools",
   "NORTON PRICE LIST.pdf":                        "Norton",
+  "Norton CP Price List.pdf":                     "Norton CP Products",
   "RR Cutting Tools Price List.pdf":              "RR Brand (Cutting Tools)",
   "RR Machine Tools and Acessories Price List.pdf": "RR Brand (Machine Tools)",
   "RR Punches Price List.pdf":                    "RR Brand (Punches)",

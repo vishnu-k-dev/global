@@ -106,5 +106,11 @@
     "brandName": "Addison (Part 3)",
     "sourceFile": "Addison_Price_List_3.pdf",
     "extractedAt": "2026-11-17T14:39:29.890Z"
+  },
+  "norton-cp-products": {
+    "hash": "3dd8cbeb6398edcd3158fc57a49563fb",
+    "brandName": "Norton CP Products",
+    "sourceFile": "Norton CP Price List.pdf",
+    "extractedAt": "2026-12-02T03:57:05.015Z"
   }
 }
